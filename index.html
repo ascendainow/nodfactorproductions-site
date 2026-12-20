@@ -1377,7 +1377,7 @@
           <source src="https://streaming.radio.co/s5bffec652/listen" type="audio/mpeg">
         </audio>
         <div class="radio-player" id="radioPlayer">
-          <button class="rp-playbtn" id="rpPlayBtn">
+          <button class="rp-playbtn" id="rpPlayBtn" aria-label="Play or pause Nod Factor Radio">
             <span id="rpIcon">▶</span>
           </button>
           <div class="rp-info">
@@ -1386,7 +1386,7 @@
           </div>
           <div class="rp-vol">
             <span style="font-size:0.9rem;">🔊</span>
-            <input type="range" id="rpVol" min="0" max="1" step="0.05" value="0.8"
+            <input type="range" id="rpVol" aria-label="Radio volume" min="0" max="1" step="0.05" value="0.8"
               oninput="document.getElementById('radioStream').volume=this.value"
               style="width:80px; accent-color:var(--orange); cursor:pointer;">
           </div>
@@ -1552,7 +1552,7 @@
 <!-- VIDEO MODAL -->
 <div id="videoModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.95); z-index:5000; align-items:center; justify-content:center; flex-direction:column;">
   <button onclick="closeVideo()" style="position:absolute; top:2rem; right:2rem; background:var(--orange); color:var(--dark); border:none; padding:0.7rem 1.5rem; font-family:'IBM Plex Mono',monospace; font-size:0.8rem; cursor:pointer; border-radius:4px;">✕ Close</button>
-  <iframe id="videoFrame" width="90%" height="80%" frameborder="0" allowfullscreen style="border-radius:8px; max-width:960px;"></iframe>
+  <iframe title="Featured video" id="videoFrame" width="90%" height="80%" frameborder="0" allowfullscreen style="border-radius:8px; max-width:960px;"></iframe>
 </div>
 
 <div class="tape-strip"></div>
@@ -1825,20 +1825,20 @@
       <input type="hidden" name="bot-field">
       <input type="hidden" name="subject" value="New Inquiry — Nod Factor Productions">
       <div class="form-group">
-        <label class="form-label">Your Name</label>
-        <input class="form-input" type="text" name="name" placeholder="Full Name" required>
+        <label for="contact-name" class="form-label">Your Name</label>
+        <input class="form-input" type="text" id="contact-name" name="name" placeholder="Full Name" required>
       </div>
       <div class="form-group">
-        <label class="form-label">Email</label>
-        <input class="form-input" type="email" name="email" placeholder="email@example.com" required>
+        <label for="contact-email" class="form-label">Email</label>
+        <input class="form-input" type="email" id="contact-email" name="email" placeholder="email@example.com" required>
       </div>
       <div class="form-group">
-        <label class="form-label">Phone (optional)</label>
-        <input class="form-input" type="tel" name="phone" placeholder="(000) 000-0000">
+        <label for="contact-phone" class="form-label">Phone (optional)</label>
+        <input class="form-input" type="tel" id="contact-phone" name="phone" placeholder="(000) 000-0000">
       </div>
       <div class="form-group">
-        <label class="form-label">Service Needed</label>
-        <select class="form-input" name="service" style="cursor:pointer;">
+        <label for="contact-service" class="form-label">Service Needed</label>
+        <select class="form-input" id="contact-service" name="service" style="cursor:pointer;">
           <option value="">Select a service...</option>
           <optgroup label="── Custom Characters & Songs ──">
             <option value="Quick Wish ($25)">Quick Wish — $25</option>
@@ -1863,8 +1863,8 @@
         </select>
       </div>
       <div class="form-group">
-        <label class="form-label">Message</label>
-        <textarea class="form-input" name="message" placeholder="Tell me what you're working on..." required></textarea>
+        <label for="contact-message" class="form-label">Message</label>
+        <textarea class="form-input" id="contact-message" name="message" placeholder="Tell me what you're working on..." required></textarea>
       </div>
       <button type="submit" class="submit-btn">Send It ▶</button>
     </form>
