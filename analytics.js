@@ -78,7 +78,7 @@
     var banner = document.createElement('section');
     banner.id = 'nfp-analytics-banner';
     banner.setAttribute('aria-label', 'Analytics cookie choices');
-    banner.innerHTML = '<p>Optional Google Analytics cookies help us understand website visits. ' +
+    banner.innerHTML = '<p>Optional Google Analytics cookies help measure visits. We also use browser storage and share visit, section and link counts with Ascend AI NOW for up to 30 days. ' +
       'Choose whether to allow analytics. <a href="/privacy-policy.html">Privacy Policy</a></p>' +
       '<div class="nfp-analytics-actions"><button type="button" id="nfp-essential-only">Use essential only</button>' +
       '<button type="button" id="nfp-allow-analytics">Allow analytics</button></div>';
